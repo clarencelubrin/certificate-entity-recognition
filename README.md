@@ -1,12 +1,12 @@
 
-# 🖼️ Certificate Entity Recognition
+# Certificate Entity Recognition
 ![demo](https://github.com/clarencelubrin/certificate-entity-recognition/blob/main/markup-img/demo.gif)
 
 This web application is designed to recognize and extract critical data entities (certificate type, awardee, event, date, location, etc.) from uploaded certificate images. It is built to automate the manual process of data entry, significantly improving efficiency and accuracy in handling large volumes of certificates.
 
 The application is deployed on a FastAPI server and uses a modern, high-performance architecture written entirely in Python.
 
-## 🖥️ Technology Stack
+## Technology Stack
 
 **Backend** Python and FastAPI
 
@@ -20,12 +20,12 @@ The application is deployed on a FastAPI server and uses a modern, high-performa
 
 **Supported Operating System** Windows
 
-## 🛠️ Installation
+## Installation
 * Download the [Certificate-Entity-Recognition-v1.1.0.zip](https://github.com/clarencelubrin/certificate-entity-recognition/releases/tag/v1.1.0) archive file.
 * Extract the Certificate-Entity-Recognition-v1.1.0.zip to a file destination of your choice.
 * Run the executable file. (Note: Running the local model for the first time may take a while since it downloads the LLM model for the postprocessing).
 
-## 📦 Architecture
+## Architecture
 
 ![alt text](https://github.com/clarencelubrin/certificate-entity-recognition/blob/main/markup-img/arch.jpg)
 
@@ -43,11 +43,11 @@ The system follows a standard pipeline combining **Computer Vision** and **Natur
 
 4. **Output** - The application compiles all the recognized entities into a Structured Output format (typically JSON), which is then returned by the FastAPI server to the user.
 
-## 🔧 Fine-tuned SpaCy NER
+## Fine-tuned SpaCy NER
 ![graph](https://github.com/clarencelubrin/certificate-entity-recognition/blob/main/markup-img/graph.png)
 The fine-tuned NER model is trained with 142 clean certificates (as ground truth patterns), 142 augmented certificates (noisy certificates), and 500 synthetic data (generated from a csv file of 50 given names, events, dates, places, etc.) with a total of 784 certificates. The *en_core_web_trf* is used as a base for the fine-tuning of the NER model. It achieved an F-Score of around 90%, recall of ~91%, and precision of ~88%.
 
-## ⚙️ Configuration
+## Configuration
 
 You can change the configuration (*config.conf*) of your local model.
 ```python
@@ -69,7 +69,7 @@ HOST                    = 127.0.0.0   # Host IP address
 PORT                    = 800         # Host port number
 ```
 
-## ⚙️ Configuration Examples
+## Configuration Examples
 
 If you prioritize accuracy:
 ```python
